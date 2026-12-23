@@ -2360,12 +2360,3 @@ p.main:has(> .imprint-title) + p.main:has(> .imprint-title) {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
-
-p.main:has(> .imprint-author),
-p.main:has(> .imprint-title),
-p.main:has(> .imprint-region),
-p.main:has(> .imprint-subtitle),
-p.main:has(> .imprint-grade) {
-    text-align: center !important;
-    text-align-last: center !important;
-}
